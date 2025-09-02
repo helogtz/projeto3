@@ -1,0 +1,106 @@
+1. 🔹 Variáveis: Guardando informações
+
+Conceito: variáveis são "caixinhas" na memória do computador que armazenam valores.
+
+Exemplo em Python:
+
+idade = 18
+nome = "Helo"
+altura = 1.65
+
+
+💡 Importância: permitem manipular e reutilizar dados sem precisar reescrevê-los.
+
+2. 🔹 Operadores Matemáticos
+
+Usamos operadores para fazer cálculos:
+
++ soma
+
+- subtração
+
+* multiplicação
+
+/ divisão
+
+% resto da divisão
+
+Exemplo:
+
+nota1 = 8
+nota2 = 6
+media = (nota1 + nota2) / 2
+print("Média:", media)
+
+3. 🔹 Estruturas Condicionais
+
+Permitem que o programa tome decisões.
+
+media = 7
+
+if media >= 6:
+    print("Aprovado!")
+else:
+    print("Reprovado!")
+
+
+💡 Usamos condições para criar lógicas diferentes em cenários variados.
+
+4. 🔹 Estratégias para Resolver Problemas
+
+Antes de programar:
+
+Entenda o problema: o que deve ser resolvido?
+
+Planeje a solução: quais dados preciso guardar (variáveis)? Que decisões devo tomar (condições)?
+
+Implemente passo a passo.
+
+Teste e refine: veja se funciona em diferentes casos.
+
+5. 🔹 Funções e Modularização
+
+Funções permitem organizar o código em blocos reutilizáveis.
+
+def calcular_media(n1, n2):
+    return (n1 + n2) / 2
+
+media = calcular_media(8, 9)
+print("Média:", media)
+
+
+Vantagem: se precisar calcular médias em outro programa, você pode reaproveitar essa função.
+
+6. 🔹 Refinamento de Código
+
+Sempre revise:
+
+O código está claro e legível?
+
+Posso reutilizar funções em outros contextos?
+
+Existe uma forma mais eficiente?
+
+Exemplo:
+❌ Código repetitivo:
+
+media = (8 + 9) / 2
+media2 = (5 + 7) / 2
+
+
+✅ Melhor versão com função reutilizável:
+
+print(calcular_media(8, 9))
+print(calcular_media(5, 7))
+
+7. 🚀 Desafio Prático (mini-projeto)
+
+Monte um programa que:
+
+Peça 3 notas ao usuário.
+
+Calcule a média.
+
+Mostre se o aluno foi Aprovado (média ≥ 6) ou Reprovado.
+
+Organize o código usando uma função.
